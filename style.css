@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #fff8f3;
+  color: #3b2f2f;
+}
+
+/* HEADER */
+header {
+  background: linear-gradient(135deg, #ffb199, #ff6f61);
+  padding: 60px 20px;
+  text-align: center;
+  color: white;
+  border-bottom-left-radius: 50px;
+  border-bottom-right-radius: 50px;
+}
+
+/* CONTAINER */
+.container {
+  max-width: 1100px;
+  margin: -40px auto 60px;
+  padding: 20px;
+}
+
+/* FORM */
+.form {
+  background: white;
+  padding: 25px;
+  border-radius: 25px;
+  box-shadow: 0 15px 40px rgba(255, 111, 97, 0.15);
+  margin-bottom: 40px;
+}
+
+/* INPUTS */
+input {
+  width: 100%;
+  padding: 14px;
+  margin: 8px 0;
+  border-radius: 12px;
+  border: 1px solid #f0d9d5;
+  background: #fffaf8;
+}
+
+/* BUTTON */
+button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #ff6f61, #ff9671);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* GRID */
+#petList {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 25px;
+}
+
+/* CARD */
+.pet-card {
+  display: flex;
+  align-items: stretch;
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(255, 111, 97, 0.12);
+}
+
+/* IMAGE */
+.pet-card img {
+  width: 180px;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* INFO */
+.pet-info {
+  flex: 1;
+  padding: 20px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* TEXT GROUP */
+.pet-info .text {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* TEXT */
+.pet-info h3 {
+  margin: 0;
+  color: #ff6f61;
+}
+
+.pet-info p {
+  margin: 0;
+  font-size: 14px;
+  color: #555;
+}
+
+/* BUTTONS */
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.actions button {
+  flex: 1;
+  padding: 10px;
+  font-size: 13px;
+  border-radius: 10px;
+}
+
+/* UPDATE */
+.update {
+  background: #ffd166;
+  color: #333;
+}
+
+/* DELETE */
+.delete {
+  background: #ff6b6b;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .pet-card {
+    flex-direction: column;
+  }
+
+  .pet-card img {
+    width: 100%;
+    height: 200px;
+  }
+}
