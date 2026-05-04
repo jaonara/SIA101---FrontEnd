@@ -98,6 +98,21 @@ async function updatePet(id) {
     const formData = new FormData();
     if (name) formData.append("name", name);
 
+    // Ask user if they want to change image
+    const changeImage = confirm("Do you want to update the image?");
+
+    if (!changeImage) {
+      // ✅ Send update immediately (name only)
+      await fetch(`${API_URL}/${id}`, {
+        method: "PUT",
+        body: formData
+      });
+
+      fetchPets();
+      return;
+    }
+
+    // If user wants image
     const imageInput = document.createElement("input");
     imageInput.type = "file";
     imageInput.click();
@@ -119,7 +134,6 @@ async function updatePet(id) {
     console.error("Update error:", err);
   }
 }
-
 // =====================
 // CLEAR FORM
 // =====================
