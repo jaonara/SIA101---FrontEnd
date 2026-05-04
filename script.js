@@ -134,6 +134,7 @@ async function updatePet(id) {
     console.error("Update error:", err);
   }
 }
+
 // =====================
 // CLEAR FORM
 // =====================
